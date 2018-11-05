@@ -1,17 +1,21 @@
-Here mainly introduces the use of this library.Considering the menu does not need to display too many items, I used 'HorizontalScrollView' to display each row.
-
-If use 
+## Getting start
+Add it in your module build.gradle at the end of repositories:
 ```
-new TimoMenu.Builder('activity');
-```
-The menu will be displayed full screen on top of activity.
-
-***
-
-
-if use
-```
-new TimoMenu.Builder('rootview');
+dependencies {
+    implementation 'me.samlss:timomenu:LATEST_VERSION'
+}
 ```
 
-The menu will be displayed on the rootView.
+The version code of the latest release can be found [here](https://github.com/samlss/TimoMenu/releases).
+
+## Features
+
+- Menu
+  - [Create](https://github.com/samlss/TimoMenu/wiki/Menu:-Create)
+  - [Header & Footer](https://github.com/samlss/TimoMenu/wiki/Menu:-Header-&-Footer)
+  - [Show & Dismiss Animation](https://github.com/samlss/TimoMenu/wiki/Menu:-Show-&-Dismiss-Animation)
+  - [Listener](https://github.com/samlss/TimoMenu/wiki/Menu:-Listener)
+- Item
+  - [Create](https://github.com/samlss/TimoMenu/wiki/Item:-Create)
+  - [Animation](https://github.com/samlss/TimoMenu/wiki/Item:-Animation)
+
