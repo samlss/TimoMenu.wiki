@@ -40,7 +40,7 @@ timoBuilder..setTimoItemClickListener(new OnTimoItemClickListener() {
  timoBuilder.setTimoItemTouchListener(new OnTimoItemTouchListener() {
                     @Override
                     public boolean onItemTouch(int row, int index, MotionEvent event, TimoItemView 				view) {
-       				   //When the item is on touch, will call this call back
+       			//When the item is on touch, will call this call back
                         //row: the row of the menu
                         //index: the index of the row
                         //view: the touched item view
