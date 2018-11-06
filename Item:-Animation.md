@@ -12,7 +12,7 @@ TimoMenu.Builder.addRow(ItemAnimation itemAnimation, List<TimoItemViewParameter>
 
 
 
-You need to pass an itemAnimation parameter, Ii define a base class that allows you to customize the opening animation of the item.
+You need to pass an itemAnimation parameter, it define a base class that allows you to customize the opening animation of the item.
 
 ```java
 public abstract class ItemAnimation {
