@@ -86,7 +86,7 @@ Builder的构造函数:
 
 
 
-怎样构建一列: 可以看[这里](https://github.com/samlss/TimoMenu/wiki/Item:-%E5%88%9B%E5%BB%BA)
+怎样构建item: 可以看[这里](https://github.com/samlss/TimoMenu/wiki/Item:-%E5%88%9B%E5%BB%BA)
 
 关于头部和尾部: 可以看[这里](https://github.com/samlss/TimoMenu/wiki/Menu:-Header-View-%E5%92%8C-Footer-View)
 
