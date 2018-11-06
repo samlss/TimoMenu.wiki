@@ -23,7 +23,7 @@ timoBuilder.setTimoMenuListener(new TimoMenuListener() {
 [OnTimoItemClickListener](https://github.com/samlss/TimoMenu/blob/master/timomenu/src/main/java/me/samlss/timomenu/interfaces/OnTimoItemClickListener.java)
 
 ```java
-timoBuilder..setTimoItemClickListener(new OnTimoItemClickListener() {
+timoBuilder.setTimoItemClickListener(new OnTimoItemClickListener() {
     @Override
     public void onItemClick(int row, int index, TimoItemView view) {
         //When the item is on click, will call this call back
