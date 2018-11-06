@@ -80,7 +80,7 @@ The following are all the methods of the [TimoMenu](https://github.com/samlss/Ti
 
 
 
-### Node
+### Note
 
 Considering the menu does not need to display too many items, I used 'HorizontalScrollView' to display each row.
 
