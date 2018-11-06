@@ -35,7 +35,7 @@ timoBuilder..setTimoItemClickListener(new OnTimoItemClickListener() {
 ```
 
 
-[TimoMenuListener](https://github.com/samlss/TimoMenu/blob/master/timomenu/src/main/java/me/samlss/timomenu/interfaces/OnTimoItemTouchListener.java)
+[OnTimoItemTouchListener](https://github.com/samlss/TimoMenu/blob/master/timomenu/src/main/java/me/samlss/timomenu/interfaces/OnTimoItemTouchListener.java)
 ```java
  timoBuilder.setTimoItemTouchListener(new OnTimoItemTouchListener() {
                     @Override
