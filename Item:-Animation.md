@@ -40,7 +40,7 @@ public abstract class ItemAnimation {
 
 In this base class, you can specify whether to use Animation or Animator.
 
-I have defined 8 animations in this library] including reference [daimajia/AndroidViewAnimations](https://github.com/daimajia/AndroidViewAnimations).
+I have defined 8 animations in this library including reference [daimajia/AndroidViewAnimations](https://github.com/daimajia/AndroidViewAnimations).
 
 1. FlipItemAnimation
 2. ScaleItemAnimation
