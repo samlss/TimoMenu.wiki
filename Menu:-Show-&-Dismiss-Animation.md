@@ -3,7 +3,7 @@ In this library, when building the menu with TimoMenu.Builder, you can specify t
 setAnimation(Animation show, Animation dismiss)
 ```
 
-And you if you do not want to any animations when the menu is showing or dismissing, you can call the below method:
+And if you do not want to any animations when the menu is showing or dismissing, you can call the below method:
 
 ```java
 setUseDefaultAnimation(boolean use)
