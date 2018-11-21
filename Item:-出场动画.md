@@ -40,7 +40,7 @@ public abstract class ItemAnimation {
 
 在这个基类中，你可以定义使用Animation或者Animator
 
-我这这里定义了8种动画，其中参考了 [daimajia/AndroidViewAnimations](https://github.com/daimajia/AndroidViewAnimations).
+我这里定义了8种动画，其中参考了 [daimajia/AndroidViewAnimations](https://github.com/daimajia/AndroidViewAnimations).
 
 1. FlipItemAnimation
 2. ScaleItemAnimation
@@ -59,7 +59,7 @@ public abstract class ItemAnimation {
 
 ### 注意
 
-关于参数**'positionOfVisibleViews'**, 我们看一下下面的图片
+关于参数**positionOfVisibleViews**, 我们看一下下面的图片
 
 ![position](https://github.com/samlss/TimoMenu/blob/master/screenshots/position_of_visible_views.png)
 
