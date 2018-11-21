@@ -41,8 +41,8 @@ Builder的构造函数:
 | setDimColor(int color)                                       | 设置暗淡颜色                                                 |
 | setMenuBackgroundDrawable(Drawable menuBackgroundDrawable)   | 设置菜单背景drawable                                         |
 | setMenuBackgroundRes(int menuBackgroundRes)                  | 设置菜单背景drawable id                                      |
-| setMoveToTheFirstOneWhenShow(boolean moveToTheFirstOneWhenShow) | 设置菜单显示的时候，是否将每一行移动到第一个位置，默认为true |
-| setDividerLine(TimoDividerLine dividerLine)                  | 设置菜单每一行之间的分割线                                   |
+| setMoveToTheFirstOneWhenShow(boolean moveToTheFirstOneWhenShow) | 设置菜单显示的时候，是否将每一列移动到第一个位置，默认为true |
+| setDividerLine(TimoDividerLine dividerLine)                  | 设置菜单每一列之间的分割线                                   |
 | setUseDefaultDividerLine(boolean use)                        | 设置菜单是否采用默认的分割线，默认为true                     |
 | setAnimation(Animation show, Animation dismiss)              | 设置菜单的显示和消失动画                                     |
 | setUseDefaultAnimation(boolean use)                          | 当没有调用上面接口指定动画的时候，是否使用默认动画，默认为true |
@@ -53,7 +53,7 @@ Builder的构造函数:
 | setTimoMenuListener(TimoMenuListener timoMenuListener)       | 设置菜单监听器，显示或消失的时候会回调此接口                 |
 | setTimoItemTouchListener(OnTimoItemTouchListener itemTouchListener) | 设置菜单item的触摸监听                                       |
 | setTimoItemClickListener(OnTimoItemClickListener timoItemClickListener) | 设置菜单item的点击监听                                       |
-| addRow(ItemAnimation itemAnimation, List<TimoItemViewParameter> timoItemViewParameters) | 添加一行item                                                 |
+| addRow(ItemAnimation itemAnimation, List<TimoItemViewParameter> timoItemViewParameters) | 添加一列item                                                 |
 | build()                                                      | 构建菜单                                                     |
 
 
@@ -66,8 +66,8 @@ Builder的构造函数:
 | showImmediately()                                            | 马上显示，没有动画                                           |
 | dismiss()                                                    | 消失时带有动画                                               |
 | dismissImmediately()                                         | 马上消失，没有动画                                           |
-| setItemAnimation(int row, ItemAnimation itemAnimation)       | 给每一行设置item的出场动画                                   |
-| setMoveToTheFirstOneWhenShow(boolean moveToTheFirstOneWhenShow) | 设置菜单显示的时候，是否将每一行移动到第一个位置，默认为true |
+| setItemAnimation(int row, ItemAnimation itemAnimation)       | 给每一列设置item的出场动画                                   |
+| setMoveToTheFirstOneWhenShow(boolean moveToTheFirstOneWhenShow) | 设置菜单显示的时候，是否将每一列移动到第一个位置，默认为true |
 | boolean isShowing()                                          | 判断菜单是否正在显示                                         |
 | MenuView getMenuView()                                       | 获取菜单的view                                               |
 | List<List<TimoItemView>> getRows()                           | 获取所有列的所有item                                         |
@@ -76,7 +76,7 @@ Builder的构造函数:
 | setHeaderLayoutRes(int headerLayoutRes)                      | 设置菜单头部                                                 |
 | setFooterView(View footerView)                               | 设置菜单尾部                                                 |
 | setFooterLayoutRes(int footerLayoutRes)                      | 设置菜单尾部                                                 |
-| addRow(ItemAnimation itemAnimation, List<TimoItemViewParameter> timoItemViewParameters) | 添加一行item                                                 |
+| addRow(ItemAnimation itemAnimation, List<TimoItemViewParameter> timoItemViewParameters) | 添加一列item                                                 |
 
 
 
