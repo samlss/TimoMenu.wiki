@@ -94,4 +94,4 @@ int itemWidth = screenWidth - 20 - 20 - 10 - 10;
 
 
 
-关于item的出场动画: 可以看 [这里](https://github.com/samlss/TimoMenu/wiki/Item:-Animation)
+关于item的出场动画: 可以看 [这里](https://github.com/samlss/TimoMenu/wiki/Item:-%E5%87%BA%E5%9C%BA%E5%8A%A8%E7%94%BB)
